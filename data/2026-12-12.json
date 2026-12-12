@@ -1,0 +1,4689 @@
+{
+  "date": "2026-12-12",
+  "horodatage_generation_utc": "2026-12-12T08:30:37Z",
+  "sites": [
+    {
+      "site_id": "guisseny_curnic",
+      "site_nom": "Plage du Curnic",
+      "baie": "Baie de Guissény",
+      "lat": 48.6464,
+      "lon": -4.4133,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 45.9,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 29.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 48.4,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 35.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 51.3,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 42.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 54.2,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 49.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 56.3,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 54.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 16.9,
+            "vent_max_kmh": 23.7,
+            "direction_dominante_deg": 237.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 15.3,
+            "vent_max_kmh": 33.4,
+            "direction_dominante_deg": 260.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 18.3,
+            "vent_max_kmh": 23.7,
+            "direction_dominante_deg": 219.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 25.0,
+            "vent_max_kmh": 31.7,
+            "direction_dominante_deg": 202.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 24.4,
+            "vent_max_kmh": 41.7,
+            "direction_dominante_deg": 207.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.3,
+            "vent_max_kmh": 18.9,
+            "direction_dominante_deg": 201.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 10.6,
+            "vent_max_kmh": 15.7,
+            "direction_dominante_deg": 109.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Brest",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Brest",
+            "coefficient": 48,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:25:00+00:00",
+              "hauteur_m": 5.77
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T17:50:00+00:00",
+              "hauteur_m": 2.58
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Brest",
+            "coefficient": 49,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T12:50:00+00:00",
+              "hauteur_m": 5.8
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:10:00+00:00",
+              "hauteur_m": 2.48
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Brest",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T13:55:00+00:00",
+              "hauteur_m": 5.99
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:10:00+00:00",
+              "hauteur_m": 2.25
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Brest",
+            "coefficient": 62,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T14:50:00+00:00",
+              "hauteur_m": 6.23
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:00:00+00:00",
+              "hauteur_m": 2.02
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Brest",
+            "coefficient": 69,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T03:15:00+00:00",
+              "hauteur_m": 6.44
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T21:45:00+00:00",
+              "hauteur_m": 1.83
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Brest",
+            "coefficient": 74,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:00:00+00:00",
+              "hauteur_m": 6.62
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:25:00+00:00",
+              "hauteur_m": 1.73
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T04:35:00+00:00",
+              "hauteur_m": 6.72
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T22:55:00+00:00",
+              "hauteur_m": 1.71
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:05:00+00:00",
+              "hauteur_m": 6.73
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:15:00+00:00",
+              "hauteur_m": 1.75
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "ploeven_ty_an_quer",
+      "site_nom": "Ploéven — Plage de Ty an Quer",
+      "baie": "Baie de Douarnenez (Nord)",
+      "lat": 48.1808,
+      "lon": -4.3194,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 70.4,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 29.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 72.9,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 35.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 75.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 42.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 78.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 49.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 80.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 54.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 14.9,
+            "vent_max_kmh": 23.1,
+            "direction_dominante_deg": 250.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 15.6,
+            "vent_max_kmh": 24.9,
+            "direction_dominante_deg": 252.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 15.3,
+            "vent_max_kmh": 19.2,
+            "direction_dominante_deg": 223.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 21.0,
+            "vent_max_kmh": 24.8,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 23.1,
+            "vent_max_kmh": 43.1,
+            "direction_dominante_deg": 210.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.4,
+            "vent_max_kmh": 20.3,
+            "direction_dominante_deg": 218.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 12.3,
+            "vent_max_kmh": 17.1,
+            "direction_dominante_deg": 106.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Brest",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Brest",
+            "coefficient": 48,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:25:00+00:00",
+              "hauteur_m": 5.77
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T17:50:00+00:00",
+              "hauteur_m": 2.58
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Brest",
+            "coefficient": 49,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T12:50:00+00:00",
+              "hauteur_m": 5.8
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:10:00+00:00",
+              "hauteur_m": 2.48
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Brest",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T13:55:00+00:00",
+              "hauteur_m": 5.99
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:10:00+00:00",
+              "hauteur_m": 2.25
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Brest",
+            "coefficient": 62,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T14:50:00+00:00",
+              "hauteur_m": 6.23
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:00:00+00:00",
+              "hauteur_m": 2.02
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Brest",
+            "coefficient": 69,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T03:15:00+00:00",
+              "hauteur_m": 6.44
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T21:45:00+00:00",
+              "hauteur_m": 1.83
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Brest",
+            "coefficient": 74,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:00:00+00:00",
+              "hauteur_m": 6.62
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:25:00+00:00",
+              "hauteur_m": 1.73
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T04:35:00+00:00",
+              "hauteur_m": 6.72
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T22:55:00+00:00",
+              "hauteur_m": 1.71
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:05:00+00:00",
+              "hauteur_m": 6.73
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:15:00+00:00",
+              "hauteur_m": 1.75
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "plonevez_sainte_anne_la_palud",
+      "site_nom": "Plonévez-Porzay — Plage de Sainte-Anne-la-Palud",
+      "baie": "Baie de Douarnenez (Nord)",
+      "lat": 48.1583,
+      "lon": -4.28,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 70.4,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 29.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 72.9,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 35.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 75.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 42.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 78.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 49.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 79.4,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 97.6,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 54.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 14.9,
+            "vent_max_kmh": 27.0,
+            "direction_dominante_deg": 246.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 17.8,
+            "vent_max_kmh": 27.6,
+            "direction_dominante_deg": 251.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 15.3,
+            "vent_max_kmh": 19.2,
+            "direction_dominante_deg": 224.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 21.0,
+            "vent_max_kmh": 24.8,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 20.8,
+            "vent_max_kmh": 35.9,
+            "direction_dominante_deg": 209.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 9.4,
+            "vent_max_kmh": 12.9,
+            "direction_dominante_deg": 202.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 12.1,
+            "vent_max_kmh": 15.5,
+            "direction_dominante_deg": 112.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Brest",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Brest",
+            "coefficient": 48,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:25:00+00:00",
+              "hauteur_m": 5.77
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T17:50:00+00:00",
+              "hauteur_m": 2.58
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Brest",
+            "coefficient": 49,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T12:50:00+00:00",
+              "hauteur_m": 5.8
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:10:00+00:00",
+              "hauteur_m": 2.48
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Brest",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T13:55:00+00:00",
+              "hauteur_m": 5.99
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:10:00+00:00",
+              "hauteur_m": 2.25
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Brest",
+            "coefficient": 62,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T14:50:00+00:00",
+              "hauteur_m": 6.23
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:00:00+00:00",
+              "hauteur_m": 2.02
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Brest",
+            "coefficient": 69,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T03:15:00+00:00",
+              "hauteur_m": 6.44
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T21:45:00+00:00",
+              "hauteur_m": 1.83
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Brest",
+            "coefficient": 74,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:00:00+00:00",
+              "hauteur_m": 6.62
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:25:00+00:00",
+              "hauteur_m": 1.73
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T04:35:00+00:00",
+              "hauteur_m": 6.72
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T22:55:00+00:00",
+              "hauteur_m": 1.71
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:05:00+00:00",
+              "hauteur_m": 6.73
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:15:00+00:00",
+              "hauteur_m": 1.75
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "plonevez_trefeuntec",
+      "site_nom": "Plonévez-Porzay — Anse de Tréfeuntec",
+      "baie": "Baie de Douarnenez (Nord)",
+      "lat": 48.1486,
+      "lon": -4.2664,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 70.4,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 29.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 72.9,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 35.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 75.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 42.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 78.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 100.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 49.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 79.4,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 97.6,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 54.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 15.0,
+            "vent_max_kmh": 30.1,
+            "direction_dominante_deg": 245.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 17.9,
+            "vent_max_kmh": 27.6,
+            "direction_dominante_deg": 251.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 14.4,
+            "vent_max_kmh": 17.7,
+            "direction_dominante_deg": 225.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 19.9,
+            "vent_max_kmh": 24.0,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 20.6,
+            "vent_max_kmh": 35.9,
+            "direction_dominante_deg": 209.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 9.4,
+            "vent_max_kmh": 12.9,
+            "direction_dominante_deg": 202.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 12.1,
+            "vent_max_kmh": 15.5,
+            "direction_dominante_deg": 112.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Brest",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Brest",
+            "coefficient": 48,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:25:00+00:00",
+              "hauteur_m": 5.77
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T17:50:00+00:00",
+              "hauteur_m": 2.58
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Brest",
+            "coefficient": 49,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T12:50:00+00:00",
+              "hauteur_m": 5.8
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:10:00+00:00",
+              "hauteur_m": 2.48
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Brest",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T13:55:00+00:00",
+              "hauteur_m": 5.99
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:10:00+00:00",
+              "hauteur_m": 2.25
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Brest",
+            "coefficient": 62,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T14:50:00+00:00",
+              "hauteur_m": 6.23
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:00:00+00:00",
+              "hauteur_m": 2.02
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Brest",
+            "coefficient": 69,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T03:15:00+00:00",
+              "hauteur_m": 6.44
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T21:45:00+00:00",
+              "hauteur_m": 1.83
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Brest",
+            "coefficient": 74,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:00:00+00:00",
+              "hauteur_m": 6.62
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:25:00+00:00",
+              "hauteur_m": 1.73
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T04:35:00+00:00",
+              "hauteur_m": 6.72
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T22:55:00+00:00",
+              "hauteur_m": 1.71
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:05:00+00:00",
+              "hauteur_m": 6.73
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:15:00+00:00",
+              "hauteur_m": 1.75
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "kerlaz_trezmalaouen",
+      "site_nom": "Kerlaz — Plage de Trezmalaouen",
+      "baie": "Baie de Douarnenez (Sud)",
+      "lat": 48.1086,
+      "lon": -4.2772,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 45.9,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 29.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 48.4,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 35.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 51.3,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 42.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 54.2,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 49.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 56.3,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 54.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 13.6,
+            "vent_max_kmh": 24.8,
+            "direction_dominante_deg": 243.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 17.2,
+            "vent_max_kmh": 24.8,
+            "direction_dominante_deg": 251.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 14.0,
+            "vent_max_kmh": 17.7,
+            "direction_dominante_deg": 224.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 19.9,
+            "vent_max_kmh": 24.0,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 20.9,
+            "vent_max_kmh": 35.0,
+            "direction_dominante_deg": 210.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 10.2,
+            "vent_max_kmh": 14.7,
+            "direction_dominante_deg": 201.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 12.8,
+            "vent_max_kmh": 15.9,
+            "direction_dominante_deg": 112.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Brest",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Brest",
+            "coefficient": 48,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:25:00+00:00",
+              "hauteur_m": 5.77
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T17:50:00+00:00",
+              "hauteur_m": 2.58
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Brest",
+            "coefficient": 49,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T12:50:00+00:00",
+              "hauteur_m": 5.8
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:10:00+00:00",
+              "hauteur_m": 2.48
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Brest",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T13:55:00+00:00",
+              "hauteur_m": 5.99
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:10:00+00:00",
+              "hauteur_m": 2.25
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Brest",
+            "coefficient": 62,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T14:50:00+00:00",
+              "hauteur_m": 6.23
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:00:00+00:00",
+              "hauteur_m": 2.02
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Brest",
+            "coefficient": 69,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T03:15:00+00:00",
+              "hauteur_m": 6.44
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T21:45:00+00:00",
+              "hauteur_m": 1.83
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Brest",
+            "coefficient": 74,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:00:00+00:00",
+              "hauteur_m": 6.62
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:25:00+00:00",
+              "hauteur_m": 1.73
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T04:35:00+00:00",
+              "hauteur_m": 6.72
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T22:55:00+00:00",
+              "hauteur_m": 1.71
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:05:00+00:00",
+              "hauteur_m": 6.73
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:15:00+00:00",
+              "hauteur_m": 1.75
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "douarnenez_ris",
+      "site_nom": "Douarnenez — Plage du Ris",
+      "baie": "Baie de Douarnenez (Sud)",
+      "lat": 48.1136,
+      "lon": -4.3128,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 45.9,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 29.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 48.4,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 35.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 51.3,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 42.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 54.2,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 49.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 56.3,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 54.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 58.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 58.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 13.5,
+            "vent_max_kmh": 24.2,
+            "direction_dominante_deg": 248.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 12.7,
+            "vent_max_kmh": 17.3,
+            "direction_dominante_deg": 251.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 13.1,
+            "vent_max_kmh": 17.7,
+            "direction_dominante_deg": 225.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 19.9,
+            "vent_max_kmh": 24.0,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 22.3,
+            "vent_max_kmh": 38.8,
+            "direction_dominante_deg": 212.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.0,
+            "vent_max_kmh": 18.6,
+            "direction_dominante_deg": 211.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 14.0,
+            "vent_max_kmh": 18.2,
+            "direction_dominante_deg": 110.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Brest",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Brest",
+            "coefficient": 48,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:25:00+00:00",
+              "hauteur_m": 5.77
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T17:50:00+00:00",
+              "hauteur_m": 2.58
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Brest",
+            "coefficient": 49,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T12:50:00+00:00",
+              "hauteur_m": 5.8
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:10:00+00:00",
+              "hauteur_m": 2.48
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Brest",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T13:55:00+00:00",
+              "hauteur_m": 5.99
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:10:00+00:00",
+              "hauteur_m": 2.25
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Brest",
+            "coefficient": 62,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T14:50:00+00:00",
+              "hauteur_m": 6.23
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:00:00+00:00",
+              "hauteur_m": 2.02
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Brest",
+            "coefficient": 69,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T03:15:00+00:00",
+              "hauteur_m": 6.44
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T21:45:00+00:00",
+              "hauteur_m": 1.83
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Brest",
+            "coefficient": 74,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:00:00+00:00",
+              "hauteur_m": 6.62
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:25:00+00:00",
+              "hauteur_m": 1.73
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T04:35:00+00:00",
+              "hauteur_m": 6.72
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T22:55:00+00:00",
+              "hauteur_m": 1.71
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Brest",
+            "coefficient": 78,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:05:00+00:00",
+              "hauteur_m": 6.73
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:15:00+00:00",
+              "hauteur_m": 1.75
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "locquirec_fond_baie",
+      "site_nom": "Locquirec — Fond de la baie",
+      "baie": "Baie de Locquirec",
+      "lat": 48.6814,
+      "lon": -3.6358,
+      "year_round": true,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 48.8,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 36.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 51.8,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 43.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 55.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 51.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 57.6,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 57.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 60.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 63.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 59.5,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 54.8,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 13.0,
+            "vent_max_kmh": 16.3,
+            "direction_dominante_deg": 221.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 10.6,
+            "vent_max_kmh": 23.7,
+            "direction_dominante_deg": 267.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 17.9,
+            "vent_max_kmh": 23.7,
+            "direction_dominante_deg": 220.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 23.2,
+            "vent_max_kmh": 29.4,
+            "direction_dominante_deg": 204.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 22.0,
+            "vent_max_kmh": 33.5,
+            "direction_dominante_deg": 205.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.3,
+            "vent_max_kmh": 18.4,
+            "direction_dominante_deg": 192.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 9.2,
+            "vent_max_kmh": 17.5,
+            "direction_dominante_deg": 119.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Roscoff",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Roscoff",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:55:00+00:00",
+              "hauteur_m": 7.25
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T18:20:00+00:00",
+              "hauteur_m": 2.6
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Roscoff",
+            "coefficient": 56,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T13:15:00+00:00",
+              "hauteur_m": 7.31
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:35:00+00:00",
+              "hauteur_m": 2.45
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Roscoff",
+            "coefficient": 63,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T14:20:00+00:00",
+              "hauteur_m": 7.58
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:35:00+00:00",
+              "hauteur_m": 2.13
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Roscoff",
+            "coefficient": 71,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T15:15:00+00:00",
+              "hauteur_m": 7.92
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:30:00+00:00",
+              "hauteur_m": 1.8
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Roscoff",
+            "coefficient": 77,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T16:00:00+00:00",
+              "hauteur_m": 8.19
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T22:10:00+00:00",
+              "hauteur_m": 1.55
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Roscoff",
+            "coefficient": 83,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:25:00+00:00",
+              "hauteur_m": 8.42
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:50:00+00:00",
+              "hauteur_m": 1.41
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T05:00:00+00:00",
+              "hauteur_m": 8.55
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T23:20:00+00:00",
+              "hauteur_m": 1.38
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:30:00+00:00",
+              "hauteur_m": 8.56
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:40:00+00:00",
+              "hauteur_m": 1.43
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "locquirec_moulin_de_la_rive",
+      "site_nom": "Locquirec — Moulin de la Rive",
+      "baie": "Baie de Locquirec",
+      "lat": 48.6928,
+      "lon": -3.6622,
+      "year_round": true,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 48.8,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 36.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 51.8,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 43.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 55.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 51.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 57.6,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 57.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 60.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 63.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 59.5,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 54.8,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 14.5,
+            "vent_max_kmh": 17.9,
+            "direction_dominante_deg": 225.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 11.5,
+            "vent_max_kmh": 25.1,
+            "direction_dominante_deg": 269.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 18.2,
+            "vent_max_kmh": 23.7,
+            "direction_dominante_deg": 221.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 23.2,
+            "vent_max_kmh": 29.4,
+            "direction_dominante_deg": 204.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 22.0,
+            "vent_max_kmh": 33.5,
+            "direction_dominante_deg": 205.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.3,
+            "vent_max_kmh": 18.4,
+            "direction_dominante_deg": 192.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 9.2,
+            "vent_max_kmh": 17.5,
+            "direction_dominante_deg": 119.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Roscoff",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Roscoff",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:55:00+00:00",
+              "hauteur_m": 7.25
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T18:20:00+00:00",
+              "hauteur_m": 2.6
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Roscoff",
+            "coefficient": 56,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T13:15:00+00:00",
+              "hauteur_m": 7.31
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:35:00+00:00",
+              "hauteur_m": 2.45
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Roscoff",
+            "coefficient": 63,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T14:20:00+00:00",
+              "hauteur_m": 7.58
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:35:00+00:00",
+              "hauteur_m": 2.13
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Roscoff",
+            "coefficient": 71,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T15:15:00+00:00",
+              "hauteur_m": 7.92
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:30:00+00:00",
+              "hauteur_m": 1.8
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Roscoff",
+            "coefficient": 77,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T16:00:00+00:00",
+              "hauteur_m": 8.19
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T22:10:00+00:00",
+              "hauteur_m": 1.55
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Roscoff",
+            "coefficient": 83,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:25:00+00:00",
+              "hauteur_m": 8.42
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:50:00+00:00",
+              "hauteur_m": 1.41
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T05:00:00+00:00",
+              "hauteur_m": 8.55
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T23:20:00+00:00",
+              "hauteur_m": 1.38
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:30:00+00:00",
+              "hauteur_m": 8.56
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:40:00+00:00",
+              "hauteur_m": 1.43
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "sibiril_mogueriec",
+      "site_nom": "Sibiril — Moguériec (le port)",
+      "baie": "Bassin de Horn-Guillec",
+      "lat": 48.685,
+      "lon": -4.0747,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 48.8,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 36.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 51.8,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 43.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 54.7,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 57.4,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 51.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 57.6,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 57.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 60.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 63.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 59.9,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 55.6,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 14.4,
+            "vent_max_kmh": 22.8,
+            "direction_dominante_deg": 229.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 13.5,
+            "vent_max_kmh": 31.0,
+            "direction_dominante_deg": 263.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 19.2,
+            "vent_max_kmh": 25.2,
+            "direction_dominante_deg": 219.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 25.4,
+            "vent_max_kmh": 33.7,
+            "direction_dominante_deg": 204.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 24.0,
+            "vent_max_kmh": 39.2,
+            "direction_dominante_deg": 209.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.4,
+            "vent_max_kmh": 18.6,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 9.4,
+            "vent_max_kmh": 14.9,
+            "direction_dominante_deg": 110.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Roscoff",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Roscoff",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:55:00+00:00",
+              "hauteur_m": 7.25
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T18:20:00+00:00",
+              "hauteur_m": 2.6
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Roscoff",
+            "coefficient": 56,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T13:15:00+00:00",
+              "hauteur_m": 7.31
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:35:00+00:00",
+              "hauteur_m": 2.45
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Roscoff",
+            "coefficient": 63,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T14:20:00+00:00",
+              "hauteur_m": 7.58
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:35:00+00:00",
+              "hauteur_m": 2.13
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Roscoff",
+            "coefficient": 71,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T15:15:00+00:00",
+              "hauteur_m": 7.92
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:30:00+00:00",
+              "hauteur_m": 1.8
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Roscoff",
+            "coefficient": 77,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T16:00:00+00:00",
+              "hauteur_m": 8.19
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T22:10:00+00:00",
+              "hauteur_m": 1.55
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Roscoff",
+            "coefficient": 83,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:25:00+00:00",
+              "hauteur_m": 8.42
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:50:00+00:00",
+              "hauteur_m": 1.41
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T05:00:00+00:00",
+              "hauteur_m": 8.55
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T23:20:00+00:00",
+              "hauteur_m": 1.38
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:30:00+00:00",
+              "hauteur_m": 8.56
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:40:00+00:00",
+              "hauteur_m": 1.43
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "plougoulm_toul_an_ouch",
+      "site_nom": "Plougoulm — Toul an Ouch",
+      "baie": "Bassin de Horn-Guillec",
+      "lat": 48.6803,
+      "lon": -4.0494,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 48.8,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 36.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 51.8,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 43.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 55.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 51.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 57.6,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 57.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 60.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 63.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 59.9,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 55.6,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 12.4,
+            "vent_max_kmh": 17.9,
+            "direction_dominante_deg": 228.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 11.0,
+            "vent_max_kmh": 25.3,
+            "direction_dominante_deg": 261.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 17.8,
+            "vent_max_kmh": 24.0,
+            "direction_dominante_deg": 220.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 23.9,
+            "vent_max_kmh": 32.9,
+            "direction_dominante_deg": 204.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 23.6,
+            "vent_max_kmh": 39.2,
+            "direction_dominante_deg": 209.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.4,
+            "vent_max_kmh": 18.6,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 9.4,
+            "vent_max_kmh": 14.9,
+            "direction_dominante_deg": 110.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Roscoff",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Roscoff",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:55:00+00:00",
+              "hauteur_m": 7.25
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T18:20:00+00:00",
+              "hauteur_m": 2.6
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Roscoff",
+            "coefficient": 56,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T13:15:00+00:00",
+              "hauteur_m": 7.31
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:35:00+00:00",
+              "hauteur_m": 2.45
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Roscoff",
+            "coefficient": 63,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T14:20:00+00:00",
+              "hauteur_m": 7.58
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:35:00+00:00",
+              "hauteur_m": 2.13
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Roscoff",
+            "coefficient": 71,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T15:15:00+00:00",
+              "hauteur_m": 7.92
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:30:00+00:00",
+              "hauteur_m": 1.8
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Roscoff",
+            "coefficient": 77,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T16:00:00+00:00",
+              "hauteur_m": 8.19
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T22:10:00+00:00",
+              "hauteur_m": 1.55
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Roscoff",
+            "coefficient": 83,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:25:00+00:00",
+              "hauteur_m": 8.42
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:50:00+00:00",
+              "hauteur_m": 1.41
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T05:00:00+00:00",
+              "hauteur_m": 8.55
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T23:20:00+00:00",
+              "hauteur_m": 1.38
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:30:00+00:00",
+              "hauteur_m": 8.56
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:40:00+00:00",
+              "hauteur_m": 1.43
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "santec_dossen",
+      "site_nom": "Santec — Plage du Dossen",
+      "baie": "Bassin de Horn-Guillec",
+      "lat": 48.7044,
+      "lon": -4.0356,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 48.8,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 36.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 51.8,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 43.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 55.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 51.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 57.6,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 57.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 60.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 58.0,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 63.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 59.9,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": 55.6,
+              "poids_applique": 0.583,
+              "disponible": true
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 0.417,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": "Open-Meteo",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "vent_moyen_kmh": 13.4,
+            "vent_max_kmh": 19.4,
+            "direction_dominante_deg": 227.0
+          },
+          {
+            "date": "2026-12-13",
+            "vent_moyen_kmh": 12.5,
+            "vent_max_kmh": 29.2,
+            "direction_dominante_deg": 264.0
+          },
+          {
+            "date": "2026-12-14",
+            "vent_moyen_kmh": 17.9,
+            "vent_max_kmh": 24.0,
+            "direction_dominante_deg": 220.0
+          },
+          {
+            "date": "2026-12-15",
+            "vent_moyen_kmh": 23.9,
+            "vent_max_kmh": 32.9,
+            "direction_dominante_deg": 204.0
+          },
+          {
+            "date": "2026-12-16",
+            "vent_moyen_kmh": 23.6,
+            "vent_max_kmh": 39.2,
+            "direction_dominante_deg": 209.0
+          },
+          {
+            "date": "2026-12-17",
+            "vent_moyen_kmh": 12.4,
+            "vent_max_kmh": 18.6,
+            "direction_dominante_deg": 198.0
+          },
+          {
+            "date": "2026-12-18",
+            "vent_moyen_kmh": 9.4,
+            "vent_max_kmh": 14.9,
+            "direction_dominante_deg": 110.0
+          }
+        ],
+        "avertissement": null
+      },
+      "maree": {
+        "port": "Roscoff",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Roscoff",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:55:00+00:00",
+              "hauteur_m": 7.25
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T18:20:00+00:00",
+              "hauteur_m": 2.6
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Roscoff",
+            "coefficient": 56,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T13:15:00+00:00",
+              "hauteur_m": 7.31
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:35:00+00:00",
+              "hauteur_m": 2.45
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Roscoff",
+            "coefficient": 63,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T14:20:00+00:00",
+              "hauteur_m": 7.58
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:35:00+00:00",
+              "hauteur_m": 2.13
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Roscoff",
+            "coefficient": 71,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T15:15:00+00:00",
+              "hauteur_m": 7.92
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:30:00+00:00",
+              "hauteur_m": 1.8
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Roscoff",
+            "coefficient": 77,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T16:00:00+00:00",
+              "hauteur_m": 8.19
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T22:10:00+00:00",
+              "hauteur_m": 1.55
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Roscoff",
+            "coefficient": 83,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:25:00+00:00",
+              "hauteur_m": 8.42
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:50:00+00:00",
+              "hauteur_m": 1.41
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T05:00:00+00:00",
+              "hauteur_m": 8.55
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T23:20:00+00:00",
+              "hauteur_m": 1.38
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:30:00+00:00",
+              "hauteur_m": 8.56
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:40:00+00:00",
+              "hauteur_m": 1.43
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    },
+    {
+      "site_id": "carantec",
+      "site_nom": "Carantec — Plage de Pen al Lann",
+      "baie": "Baie de Carantec",
+      "lat": 48.6739,
+      "lon": -3.9119,
+      "year_round": false,
+      "previsions": [
+        {
+          "horizon": "J+1",
+          "date": "2026-12-13",
+          "score": 36.0,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 36.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+2",
+          "date": "2026-12-14",
+          "score": 43.0,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 43.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+3",
+          "date": "2026-12-15",
+          "score": 51.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 51.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+4",
+          "date": "2026-12-16",
+          "score": 57.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 57.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+5",
+          "date": "2026-12-17",
+          "score": 63.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 63.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+6",
+          "date": "2026-12-18",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        },
+        {
+          "horizon": "J+7",
+          "date": "2026-12-19",
+          "score": 66.0,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
+          "facteurs": {
+            "fai_zone_2": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "vent": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            },
+            "coef_maree": {
+              "valeur": 66.0,
+              "poids_applique": 1.0,
+              "disponible": true
+            },
+            "ndvi_zone_1": {
+              "valeur": null,
+              "poids_applique": 0,
+              "disponible": false
+            }
+          }
+        }
+      ],
+      "sentinel": {
+        "image_la_plus_recente": null,
+        "image_non_exploitee": null,
+        "image_miniature": null,
+        "image_miniature_pelagique": null,
+        "ndvi_zone_0": null,
+        "ndvi_zone_1": null,
+        "fai_zone_2": null,
+        "avertissement": null
+      },
+      "meteo": {
+        "source": null,
+        "previsions": [],
+        "avertissement": "Données vent indisponibles (Météo-France et Open-Meteo en échec)."
+      },
+      "maree": {
+        "port": "Roscoff",
+        "previsions": [
+          {
+            "date": "2026-12-12",
+            "port": "Roscoff",
+            "coefficient": 55,
+            "pleine_mer": {
+              "heure_utc": "2026-12-12T11:55:00+00:00",
+              "hauteur_m": 7.25
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-12T18:20:00+00:00",
+              "hauteur_m": 2.6
+            }
+          },
+          {
+            "date": "2026-12-13",
+            "port": "Roscoff",
+            "coefficient": 56,
+            "pleine_mer": {
+              "heure_utc": "2026-12-13T13:15:00+00:00",
+              "hauteur_m": 7.31
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-13T19:35:00+00:00",
+              "hauteur_m": 2.45
+            }
+          },
+          {
+            "date": "2026-12-14",
+            "port": "Roscoff",
+            "coefficient": 63,
+            "pleine_mer": {
+              "heure_utc": "2026-12-14T14:20:00+00:00",
+              "hauteur_m": 7.58
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-14T20:35:00+00:00",
+              "hauteur_m": 2.13
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "port": "Roscoff",
+            "coefficient": 71,
+            "pleine_mer": {
+              "heure_utc": "2026-12-15T15:15:00+00:00",
+              "hauteur_m": 7.92
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-15T21:30:00+00:00",
+              "hauteur_m": 1.8
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "port": "Roscoff",
+            "coefficient": 77,
+            "pleine_mer": {
+              "heure_utc": "2026-12-16T16:00:00+00:00",
+              "hauteur_m": 8.19
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-16T22:10:00+00:00",
+              "hauteur_m": 1.55
+            }
+          },
+          {
+            "date": "2026-12-17",
+            "port": "Roscoff",
+            "coefficient": 83,
+            "pleine_mer": {
+              "heure_utc": "2026-12-17T04:25:00+00:00",
+              "hauteur_m": 8.42
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-17T22:50:00+00:00",
+              "hauteur_m": 1.41
+            }
+          },
+          {
+            "date": "2026-12-18",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-18T05:00:00+00:00",
+              "hauteur_m": 8.55
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-18T23:20:00+00:00",
+              "hauteur_m": 1.38
+            }
+          },
+          {
+            "date": "2026-12-19",
+            "port": "Roscoff",
+            "coefficient": 86,
+            "pleine_mer": {
+              "heure_utc": "2026-12-19T05:30:00+00:00",
+              "hauteur_m": 8.56
+            },
+            "basse_mer": {
+              "heure_utc": "2026-12-19T11:40:00+00:00",
+              "hauteur_m": 1.43
+            }
+          }
+        ],
+        "avertissement": null
+      },
+      "airbreizh": {
+        "station": null,
+        "mesure": null,
+        "raison": "Hors saison de surveillance H2S."
+      }
+    }
+  ],
+  "avertissements_globaux": [
+    "Données Sentinel-2 indisponibles aujourd'hui : Authentification CDSE impossible (clés manquantes ou erreur réseau)."
+  ],
+  "poids_appliques": {
+    "fai_zone_2": 0.2,
+    "vent": 0.35,
+    "coef_maree": 0.25,
+    "ndvi_zone_1": 0.2
+  },
+  "airbreizh_statut": "hors_saison"
+}
