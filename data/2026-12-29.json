@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "horodatage_generation_utc": "2026-12-29T00:49:10Z",
+  "horodatage_generation_utc": "2026-12-29T22:30:19Z",
   "sites": [
     {
       "site_id": "guisseny_curnic",
@@ -13,7 +13,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 40.2,
+          "score": 37.6,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -24,7 +24,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 40.4,
+              "valeur": 35.9,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -43,7 +43,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 74.0,
+          "score": 59.8,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -54,7 +54,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 89.0,
+              "valeur": 64.6,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -73,7 +73,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 64.3,
+          "score": 68.8,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -84,7 +84,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 64.6,
+              "valeur": 72.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -133,10 +133,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 66.3,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 90.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -144,7 +144,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -163,7 +163,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 67.2,
+          "score": 60.6,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -174,7 +174,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 46.8,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -236,45 +236,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 27.3,
-            "vent_max_kmh": 33.0,
-            "direction_dominante_deg": 255.0
+            "vent_moyen_kmh": 28.2,
+            "vent_max_kmh": 31.7,
+            "direction_dominante_deg": 251.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 36.0,
-            "vent_max_kmh": 52.7,
-            "direction_dominante_deg": 255.0
+            "vent_moyen_kmh": 38.8,
+            "vent_max_kmh": 59.6,
+            "direction_dominante_deg": 258.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 31.9,
-            "vent_max_kmh": 43.0,
-            "direction_dominante_deg": 291.0
+            "vent_moyen_kmh": 47.1,
+            "vent_max_kmh": 67.9,
+            "direction_dominante_deg": 290.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 47.1,
-            "vent_max_kmh": 64.6,
-            "direction_dominante_deg": 271.0
+            "vent_moyen_kmh": 42.4,
+            "vent_max_kmh": 68.5,
+            "direction_dominante_deg": 278.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 13.9,
-            "vent_max_kmh": 21.4,
-            "direction_dominante_deg": 322.0
+            "vent_moyen_kmh": 22.5,
+            "vent_max_kmh": 26.6,
+            "direction_dominante_deg": 313.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 11.2,
-            "vent_max_kmh": 21.3,
-            "direction_dominante_deg": 234.0
+            "vent_moyen_kmh": 16.4,
+            "vent_max_kmh": 21.4,
+            "direction_dominante_deg": 307.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 24.0,
-            "vent_max_kmh": 33.7,
-            "direction_dominante_deg": 228.0
+            "vent_moyen_kmh": 32.0,
+            "vent_max_kmh": 49.0,
+            "direction_dominante_deg": 245.0
           }
         ],
         "avertissement": null
@@ -406,7 +406,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 72.8,
+          "score": 69.2,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -417,7 +417,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 96.2,
+              "valeur": 90.1,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -436,7 +436,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 54.7,
+          "score": 52.8,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -447,7 +447,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 55.9,
+              "valeur": 52.7,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -466,7 +466,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 43.2,
+          "score": 45.9,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -477,7 +477,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 28.4,
+              "valeur": 32.9,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -526,7 +526,7 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 63.3,
+          "score": 66.3,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -537,7 +537,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 52.8,
+              "valeur": 58.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -556,7 +556,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 91.7,
+          "score": 86.5,
           "niveau": 4,
           "nom_niveau": "Critique",
           "couleur": "#C0392B",
@@ -567,7 +567,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 91.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -629,45 +629,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 20.3,
-            "vent_max_kmh": 24.5,
-            "direction_dominante_deg": 261.0
+            "vent_moyen_kmh": 25.1,
+            "vent_max_kmh": 35.9,
+            "direction_dominante_deg": 260.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 27.4,
-            "vent_max_kmh": 35.2,
-            "direction_dominante_deg": 261.0
+            "vent_moyen_kmh": 31.2,
+            "vent_max_kmh": 47.7,
+            "direction_dominante_deg": 262.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 26.3,
-            "vent_max_kmh": 33.8,
-            "direction_dominante_deg": 297.0
+            "vent_moyen_kmh": 28.3,
+            "vent_max_kmh": 50.2,
+            "direction_dominante_deg": 303.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 43.5,
-            "vent_max_kmh": 59.4,
-            "direction_dominante_deg": 275.0
+            "vent_moyen_kmh": 40.7,
+            "vent_max_kmh": 72.7,
+            "direction_dominante_deg": 280.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 12.1,
-            "vent_max_kmh": 20.1,
-            "direction_dominante_deg": 321.0
+            "vent_moyen_kmh": 14.0,
+            "vent_max_kmh": 19.0,
+            "direction_dominante_deg": 316.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 8.7,
-            "vent_max_kmh": 19.4,
-            "direction_dominante_deg": 115.0
+            "vent_moyen_kmh": 11.5,
+            "vent_max_kmh": 18.6,
+            "direction_dominante_deg": 316.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 22.5,
-            "vent_max_kmh": 28.7,
-            "direction_dominante_deg": 230.0
+            "vent_moyen_kmh": 30.5,
+            "vent_max_kmh": 44.8,
+            "direction_dominante_deg": 250.0
           }
         ],
         "avertissement": null
@@ -799,7 +799,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 70.5,
+          "score": 66.7,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -810,7 +810,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 92.2,
+              "valeur": 85.8,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -829,10 +829,10 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 54.7,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 49.0,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -840,7 +840,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 55.9,
+              "valeur": 46.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -859,7 +859,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 43.4,
+          "score": 45.9,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -870,7 +870,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 28.6,
+              "valeur": 32.9,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -889,7 +889,7 @@
         {
           "horizon": "J+4",
           "date": "2027-01-02",
-          "score": 61.5,
+          "score": 63.8,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -900,7 +900,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 54.0,
+              "valeur": 58.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -919,7 +919,7 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 60.3,
+          "score": 66.3,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -930,7 +930,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 47.6,
+              "valeur": 58.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -949,7 +949,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 91.7,
+          "score": 88.4,
           "niveau": 4,
           "nom_niveau": "Critique",
           "couleur": "#C0392B",
@@ -960,7 +960,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 94.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1022,45 +1022,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 21.2,
-            "vent_max_kmh": 23.9,
-            "direction_dominante_deg": 260.0
+            "vent_moyen_kmh": 22.4,
+            "vent_max_kmh": 27.9,
+            "direction_dominante_deg": 258.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 29.9,
-            "vent_max_kmh": 45.1,
+            "vent_moyen_kmh": 33.9,
+            "vent_max_kmh": 53.7,
             "direction_dominante_deg": 260.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 26.3,
-            "vent_max_kmh": 33.8,
-            "direction_dominante_deg": 297.0
+            "vent_moyen_kmh": 32.4,
+            "vent_max_kmh": 70.9,
+            "direction_dominante_deg": 302.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 43.4,
-            "vent_max_kmh": 59.4,
-            "direction_dominante_deg": 275.0
+            "vent_moyen_kmh": 40.7,
+            "vent_max_kmh": 72.7,
+            "direction_dominante_deg": 280.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 9.0,
-            "vent_max_kmh": 13.5,
+            "vent_moyen_kmh": 13.8,
+            "vent_max_kmh": 19.0,
             "direction_dominante_deg": 315.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 7.4,
-            "vent_max_kmh": 16.9,
-            "direction_dominante_deg": 120.0
+            "vent_moyen_kmh": 10.2,
+            "vent_max_kmh": 16.0,
+            "direction_dominante_deg": 310.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 19.5,
-            "vent_max_kmh": 27.0,
-            "direction_dominante_deg": 224.0
+            "vent_moyen_kmh": 28.5,
+            "vent_max_kmh": 41.0,
+            "direction_dominante_deg": 251.0
           }
         ],
         "avertissement": null
@@ -1192,7 +1192,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 70.7,
+          "score": 67.0,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -1203,7 +1203,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 92.6,
+              "valeur": 86.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1222,7 +1222,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 49.7,
+          "score": 49.2,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -1233,7 +1233,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 47.4,
+              "valeur": 46.5,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1252,7 +1252,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 44.2,
+          "score": 45.0,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -1263,7 +1263,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 30.0,
+              "valeur": 31.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1282,7 +1282,7 @@
         {
           "horizon": "J+4",
           "date": "2027-01-02",
-          "score": 61.7,
+          "score": 63.8,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -1293,7 +1293,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 54.4,
+              "valeur": 58.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1312,7 +1312,7 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 60.3,
+          "score": 66.3,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -1323,7 +1323,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 47.6,
+              "valeur": 58.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1342,7 +1342,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 91.7,
+          "score": 88.4,
           "niveau": 4,
           "nom_niveau": "Critique",
           "couleur": "#C0392B",
@@ -1353,7 +1353,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 94.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1415,45 +1415,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 20.9,
-            "vent_max_kmh": 23.1,
-            "direction_dominante_deg": 260.0
+            "vent_moyen_kmh": 22.4,
+            "vent_max_kmh": 27.9,
+            "direction_dominante_deg": 258.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 29.6,
-            "vent_max_kmh": 45.3,
+            "vent_moyen_kmh": 33.6,
+            "vent_max_kmh": 52.5,
             "direction_dominante_deg": 259.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 31.6,
-            "vent_max_kmh": 41.5,
-            "direction_dominante_deg": 297.0
+            "vent_moyen_kmh": 32.2,
+            "vent_max_kmh": 69.0,
+            "direction_dominante_deg": 301.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 42.5,
-            "vent_max_kmh": 58.2,
-            "direction_dominante_deg": 276.0
+            "vent_moyen_kmh": 41.6,
+            "vent_max_kmh": 68.9,
+            "direction_dominante_deg": 281.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 9.1,
-            "vent_max_kmh": 13.5,
-            "direction_dominante_deg": 315.0
+            "vent_moyen_kmh": 17.4,
+            "vent_max_kmh": 21.0,
+            "direction_dominante_deg": 318.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 7.4,
-            "vent_max_kmh": 16.9,
-            "direction_dominante_deg": 120.0
+            "vent_moyen_kmh": 10.2,
+            "vent_max_kmh": 16.0,
+            "direction_dominante_deg": 310.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 19.5,
-            "vent_max_kmh": 27.0,
-            "direction_dominante_deg": 224.0
+            "vent_moyen_kmh": 28.5,
+            "vent_max_kmh": 41.0,
+            "direction_dominante_deg": 251.0
           }
         ],
         "avertissement": null
@@ -1585,7 +1585,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 46.9,
+          "score": 43.6,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -1596,7 +1596,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 51.9,
+              "valeur": 46.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1615,7 +1615,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 74.2,
+          "score": 70.4,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -1626,7 +1626,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 89.4,
+              "valeur": 82.9,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1645,7 +1645,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 68.5,
+          "score": 69.5,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -1656,7 +1656,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 71.8,
+              "valeur": 73.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1705,10 +1705,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 61.2,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 90.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -1716,7 +1716,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 49.2,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1735,7 +1735,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 67.2,
+          "score": 63.3,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -1746,7 +1746,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 51.3,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -1808,45 +1808,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 19.6,
-            "vent_max_kmh": 24.0,
-            "direction_dominante_deg": 258.0
-          },
-          {
-            "date": "2026-12-30",
-            "vent_moyen_kmh": 28.8,
-            "vent_max_kmh": 50.6,
+            "vent_moyen_kmh": 18.6,
+            "vent_max_kmh": 22.0,
             "direction_dominante_deg": 257.0
           },
           {
+            "date": "2026-12-30",
+            "vent_moyen_kmh": 32.4,
+            "vent_max_kmh": 55.2,
+            "direction_dominante_deg": 259.0
+          },
+          {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 31.6,
-            "vent_max_kmh": 41.5,
-            "direction_dominante_deg": 297.0
+            "vent_moyen_kmh": 35.7,
+            "vent_max_kmh": 69.4,
+            "direction_dominante_deg": 300.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 42.6,
-            "vent_max_kmh": 58.2,
-            "direction_dominante_deg": 276.0
+            "vent_moyen_kmh": 41.6,
+            "vent_max_kmh": 68.9,
+            "direction_dominante_deg": 281.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 10.0,
-            "vent_max_kmh": 15.6,
-            "direction_dominante_deg": 322.0
+            "vent_moyen_kmh": 17.9,
+            "vent_max_kmh": 21.0,
+            "direction_dominante_deg": 318.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 7.8,
-            "vent_max_kmh": 16.9,
-            "direction_dominante_deg": 153.0
+            "vent_moyen_kmh": 11.4,
+            "vent_max_kmh": 17.6,
+            "direction_dominante_deg": 311.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 20.5,
-            "vent_max_kmh": 28.7,
-            "direction_dominante_deg": 228.0
+            "vent_moyen_kmh": 29.2,
+            "vent_max_kmh": 42.9,
+            "direction_dominante_deg": 251.0
           }
         ],
         "avertissement": null
@@ -2008,7 +2008,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 74.2,
+          "score": 75.0,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2019,7 +2019,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 89.4,
+              "valeur": 90.7,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2038,7 +2038,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 68.5,
+          "score": 69.5,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2049,7 +2049,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 71.8,
+              "valeur": 73.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2098,10 +2098,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 62.8,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 90.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -2109,7 +2109,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 52.0,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2128,7 +2128,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 67.2,
+          "score": 63.7,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2139,7 +2139,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 52.1,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2201,45 +2201,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 17.3,
-            "vent_max_kmh": 30.8,
-            "direction_dominante_deg": 257.0
+            "vent_moyen_kmh": 24.0,
+            "vent_max_kmh": 29.0,
+            "direction_dominante_deg": 259.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 20.4,
-            "vent_max_kmh": 33.6,
-            "direction_dominante_deg": 257.0
+            "vent_moyen_kmh": 23.6,
+            "vent_max_kmh": 38.2,
+            "direction_dominante_deg": 256.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 31.6,
-            "vent_max_kmh": 41.5,
+            "vent_moyen_kmh": 30.8,
+            "vent_max_kmh": 49.2,
             "direction_dominante_deg": 297.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 42.6,
-            "vent_max_kmh": 58.2,
-            "direction_dominante_deg": 276.0
+            "vent_moyen_kmh": 41.6,
+            "vent_max_kmh": 68.9,
+            "direction_dominante_deg": 281.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 12.3,
-            "vent_max_kmh": 19.0,
-            "direction_dominante_deg": 333.0
+            "vent_moyen_kmh": 19.0,
+            "vent_max_kmh": 25.3,
+            "direction_dominante_deg": 318.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 8.5,
-            "vent_max_kmh": 17.5,
-            "direction_dominante_deg": 95.0
+            "vent_moyen_kmh": 13.9,
+            "vent_max_kmh": 20.7,
+            "direction_dominante_deg": 324.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 22.9,
-            "vent_max_kmh": 30.8,
-            "direction_dominante_deg": 234.0
+            "vent_moyen_kmh": 28.7,
+            "vent_max_kmh": 43.4,
+            "direction_dominante_deg": 255.0
           }
         ],
         "avertissement": null
@@ -2401,7 +2401,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 50.6,
+          "score": 51.3,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2412,7 +2412,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 41.8,
+              "valeur": 43.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2431,7 +2431,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 44.1,
+          "score": 46.6,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -2442,7 +2442,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 22.0,
+              "valeur": 26.3,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2521,7 +2521,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 72.2,
+          "score": 66.6,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2532,7 +2532,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 48.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2595,44 +2595,44 @@
           {
             "date": "2026-12-29",
             "vent_moyen_kmh": 18.0,
-            "vent_max_kmh": 22.4,
-            "direction_dominante_deg": 243.0
+            "vent_max_kmh": 22.3,
+            "direction_dominante_deg": 232.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 23.3,
-            "vent_max_kmh": 33.1,
-            "direction_dominante_deg": 239.0
+            "vent_moyen_kmh": 24.2,
+            "vent_max_kmh": 32.1,
+            "direction_dominante_deg": 240.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 35.1,
-            "vent_max_kmh": 47.7,
-            "direction_dominante_deg": 277.0
+            "vent_moyen_kmh": 34.4,
+            "vent_max_kmh": 49.3,
+            "direction_dominante_deg": 279.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 50.4,
-            "vent_max_kmh": 69.1,
-            "direction_dominante_deg": 265.0
+            "vent_moyen_kmh": 44.8,
+            "vent_max_kmh": 69.2,
+            "direction_dominante_deg": 269.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 13.8,
-            "vent_max_kmh": 20.2,
-            "direction_dominante_deg": 304.0
+            "vent_moyen_kmh": 22.9,
+            "vent_max_kmh": 32.8,
+            "direction_dominante_deg": 303.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 10.4,
-            "vent_max_kmh": 16.4,
-            "direction_dominante_deg": 264.0
+            "vent_moyen_kmh": 14.0,
+            "vent_max_kmh": 18.8,
+            "direction_dominante_deg": 302.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 23.0,
-            "vent_max_kmh": 32.3,
-            "direction_dominante_deg": 196.0
+            "vent_moyen_kmh": 31.0,
+            "vent_max_kmh": 42.2,
+            "direction_dominante_deg": 242.0
           }
         ],
         "avertissement": null
@@ -2764,7 +2764,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 54.2,
+          "score": 52.4,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2775,7 +2775,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 54.8,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2794,10 +2794,10 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 50.6,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 46.3,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -2805,7 +2805,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 41.8,
+              "valeur": 34.3,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2824,7 +2824,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 44.1,
+          "score": 46.6,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -2835,7 +2835,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 22.0,
+              "valeur": 26.3,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2914,7 +2914,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 72.2,
+          "score": 66.6,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -2925,7 +2925,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 48.4,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -2987,45 +2987,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 21.4,
-            "vent_max_kmh": 31.1,
-            "direction_dominante_deg": 249.0
+            "vent_moyen_kmh": 23.0,
+            "vent_max_kmh": 27.5,
+            "direction_dominante_deg": 242.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 24.9,
-            "vent_max_kmh": 33.1,
-            "direction_dominante_deg": 241.0
+            "vent_moyen_kmh": 27.0,
+            "vent_max_kmh": 41.3,
+            "direction_dominante_deg": 242.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 35.1,
-            "vent_max_kmh": 47.7,
-            "direction_dominante_deg": 277.0
+            "vent_moyen_kmh": 39.8,
+            "vent_max_kmh": 61.2,
+            "direction_dominante_deg": 281.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 50.4,
-            "vent_max_kmh": 69.1,
-            "direction_dominante_deg": 265.0
+            "vent_moyen_kmh": 44.8,
+            "vent_max_kmh": 69.2,
+            "direction_dominante_deg": 269.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 13.8,
-            "vent_max_kmh": 20.2,
-            "direction_dominante_deg": 304.0
+            "vent_moyen_kmh": 22.9,
+            "vent_max_kmh": 32.8,
+            "direction_dominante_deg": 303.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 10.4,
-            "vent_max_kmh": 16.4,
-            "direction_dominante_deg": 264.0
+            "vent_moyen_kmh": 14.0,
+            "vent_max_kmh": 18.8,
+            "direction_dominante_deg": 302.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 23.0,
-            "vent_max_kmh": 32.3,
-            "direction_dominante_deg": 196.0
+            "vent_moyen_kmh": 31.0,
+            "vent_max_kmh": 42.2,
+            "direction_dominante_deg": 242.0
           }
         ],
         "avertissement": null
@@ -3157,7 +3157,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 49.6,
+          "score": 48.3,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -3168,7 +3168,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 50.0,
+              "valeur": 47.8,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3187,7 +3187,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 46.0,
+          "score": 42.6,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -3198,7 +3198,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 33.8,
+              "valeur": 28.1,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3247,7 +3247,7 @@
         {
           "horizon": "J+4",
           "date": "2027-01-02",
-          "score": 93.3,
+          "score": 91.3,
           "niveau": 4,
           "nom_niveau": "Critique",
           "couleur": "#C0392B",
@@ -3258,7 +3258,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 96.5,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3277,10 +3277,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 71.3,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 95.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -3288,7 +3288,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3307,7 +3307,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 72.2,
+          "score": 64.1,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -3318,7 +3318,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 44.1,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3380,45 +3380,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 23.1,
-            "vent_max_kmh": 25.6,
-            "direction_dominante_deg": 253.0
+            "vent_moyen_kmh": 20.2,
+            "vent_max_kmh": 26.5,
+            "direction_dominante_deg": 245.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 30.0,
-            "vent_max_kmh": 40.8,
-            "direction_dominante_deg": 246.0
+            "vent_moyen_kmh": 31.4,
+            "vent_max_kmh": 52.7,
+            "direction_dominante_deg": 248.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 40.1,
-            "vent_max_kmh": 51.0,
-            "direction_dominante_deg": 287.0
+            "vent_moyen_kmh": 43.7,
+            "vent_max_kmh": 66.4,
+            "direction_dominante_deg": 292.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 56.2,
-            "vent_max_kmh": 80.2,
-            "direction_dominante_deg": 268.0
+            "vent_moyen_kmh": 50.1,
+            "vent_max_kmh": 80.0,
+            "direction_dominante_deg": 276.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 14.3,
-            "vent_max_kmh": 22.5,
-            "direction_dominante_deg": 318.0
+            "vent_moyen_kmh": 27.2,
+            "vent_max_kmh": 33.5,
+            "direction_dominante_deg": 314.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 11.2,
-            "vent_max_kmh": 19.1,
-            "direction_dominante_deg": 254.0
+            "vent_moyen_kmh": 16.5,
+            "vent_max_kmh": 22.2,
+            "direction_dominante_deg": 308.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 23.3,
-            "vent_max_kmh": 28.6,
-            "direction_dominante_deg": 207.0
+            "vent_moyen_kmh": 33.7,
+            "vent_max_kmh": 51.5,
+            "direction_dominante_deg": 244.0
           }
         ],
         "avertissement": null
@@ -3550,7 +3550,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 54.2,
+          "score": 54.1,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -3561,7 +3561,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 57.7,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3580,10 +3580,10 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 48.1,
-          "niveau": 2,
-          "nom_niveau": "Vigilance",
-          "couleur": "#F1C40F",
+          "score": 50.1,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -3591,7 +3591,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 37.5,
+              "valeur": 40.9,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3610,7 +3610,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 44.1,
+          "score": 45.0,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -3621,7 +3621,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 22.0,
+              "valeur": 23.6,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3640,7 +3640,7 @@
         {
           "horizon": "J+4",
           "date": "2027-01-02",
-          "score": 93.3,
+          "score": 92.9,
           "niveau": 4,
           "nom_niveau": "Critique",
           "couleur": "#C0392B",
@@ -3651,7 +3651,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 99.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3670,10 +3670,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 71.3,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 95.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -3681,7 +3681,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3700,7 +3700,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 72.2,
+          "score": 64.1,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -3711,7 +3711,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 44.1,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3773,45 +3773,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 19.4,
-            "vent_max_kmh": 22.7,
-            "direction_dominante_deg": 253.0
+            "vent_moyen_kmh": 18.6,
+            "vent_max_kmh": 24.2,
+            "direction_dominante_deg": 244.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 24.6,
-            "vent_max_kmh": 36.9,
-            "direction_dominante_deg": 243.0
+            "vent_moyen_kmh": 25.2,
+            "vent_max_kmh": 38.6,
+            "direction_dominante_deg": 246.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 37.8,
-            "vent_max_kmh": 47.3,
-            "direction_dominante_deg": 285.0
+            "vent_moyen_kmh": 35.7,
+            "vent_max_kmh": 51.9,
+            "direction_dominante_deg": 288.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 52.6,
-            "vent_max_kmh": 74.4,
-            "direction_dominante_deg": 267.0
+            "vent_moyen_kmh": 46.5,
+            "vent_max_kmh": 73.5,
+            "direction_dominante_deg": 275.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 14.3,
-            "vent_max_kmh": 22.5,
-            "direction_dominante_deg": 318.0
+            "vent_moyen_kmh": 25.5,
+            "vent_max_kmh": 32.4,
+            "direction_dominante_deg": 313.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 11.2,
-            "vent_max_kmh": 19.1,
-            "direction_dominante_deg": 254.0
+            "vent_moyen_kmh": 16.5,
+            "vent_max_kmh": 22.2,
+            "direction_dominante_deg": 308.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 23.3,
-            "vent_max_kmh": 28.6,
-            "direction_dominante_deg": 207.0
+            "vent_moyen_kmh": 33.7,
+            "vent_max_kmh": 51.5,
+            "direction_dominante_deg": 244.0
           }
         ],
         "avertissement": null
@@ -3943,7 +3943,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 51.6,
+          "score": 50.2,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -3954,7 +3954,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 53.4,
+              "valeur": 51.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -3973,7 +3973,7 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 48.1,
+          "score": 45.9,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -3984,7 +3984,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 37.5,
+              "valeur": 33.7,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4003,7 +4003,7 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 44.1,
+          "score": 45.0,
           "niveau": 2,
           "nom_niveau": "Vigilance",
           "couleur": "#F1C40F",
@@ -4014,7 +4014,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 22.0,
+              "valeur": 23.6,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4033,7 +4033,7 @@
         {
           "horizon": "J+4",
           "date": "2027-01-02",
-          "score": 93.3,
+          "score": 92.9,
           "niveau": 4,
           "nom_niveau": "Critique",
           "couleur": "#C0392B",
@@ -4044,7 +4044,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 99.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4063,10 +4063,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 71.3,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 95.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -4074,7 +4074,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4093,7 +4093,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 72.2,
+          "score": 64.1,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -4104,7 +4104,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 44.1,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4166,45 +4166,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 22.6,
-            "vent_max_kmh": 25.4,
-            "direction_dominante_deg": 254.0
+            "vent_moyen_kmh": 21.9,
+            "vent_max_kmh": 25.2,
+            "direction_dominante_deg": 247.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 27.9,
-            "vent_max_kmh": 37.1,
-            "direction_dominante_deg": 246.0
+            "vent_moyen_kmh": 29.4,
+            "vent_max_kmh": 48.1,
+            "direction_dominante_deg": 247.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 37.8,
-            "vent_max_kmh": 47.3,
-            "direction_dominante_deg": 285.0
+            "vent_moyen_kmh": 40.2,
+            "vent_max_kmh": 54.9,
+            "direction_dominante_deg": 293.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 52.6,
-            "vent_max_kmh": 74.4,
-            "direction_dominante_deg": 267.0
+            "vent_moyen_kmh": 46.5,
+            "vent_max_kmh": 73.5,
+            "direction_dominante_deg": 275.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 14.3,
-            "vent_max_kmh": 22.5,
-            "direction_dominante_deg": 318.0
+            "vent_moyen_kmh": 25.5,
+            "vent_max_kmh": 32.4,
+            "direction_dominante_deg": 313.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 11.2,
-            "vent_max_kmh": 19.1,
-            "direction_dominante_deg": 254.0
+            "vent_moyen_kmh": 16.5,
+            "vent_max_kmh": 22.2,
+            "direction_dominante_deg": 308.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 23.3,
-            "vent_max_kmh": 28.6,
-            "direction_dominante_deg": 207.0
+            "vent_moyen_kmh": 33.7,
+            "vent_max_kmh": 51.5,
+            "direction_dominante_deg": 244.0
           }
         ],
         "avertissement": null
@@ -4336,7 +4336,7 @@
         {
           "horizon": "J+1",
           "date": "2026-12-30",
-          "score": 53.3,
+          "score": 51.5,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -4347,7 +4347,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 56.4,
+              "valeur": 53.2,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4366,10 +4366,10 @@
         {
           "horizon": "J+2",
           "date": "2026-12-31",
-          "score": 59.0,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 48.7,
+          "niveau": 2,
+          "nom_niveau": "Vigilance",
+          "couleur": "#F1C40F",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -4377,7 +4377,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 56.1,
+              "valeur": 38.5,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4396,10 +4396,10 @@
         {
           "horizon": "J+3",
           "date": "2027-01-01",
-          "score": 49.0,
-          "niveau": 2,
-          "nom_niveau": "Vigilance",
-          "couleur": "#F1C40F",
+          "score": 53.6,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -4407,7 +4407,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 30.5,
+              "valeur": 38.3,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4426,10 +4426,10 @@
         {
           "horizon": "J+4",
           "date": "2027-01-02",
-          "score": 93.3,
-          "niveau": 4,
-          "nom_niveau": "Critique",
-          "couleur": "#C0392B",
+          "score": 68.8,
+          "niveau": 3,
+          "nom_niveau": "Alerte",
+          "couleur": "#E67E22",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -4437,7 +4437,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 100.0,
+              "valeur": 58.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4456,10 +4456,10 @@
         {
           "horizon": "J+5",
           "date": "2027-01-03",
-          "score": 71.3,
-          "niveau": 3,
-          "nom_niveau": "Alerte",
-          "couleur": "#E67E22",
+          "score": 95.8,
+          "niveau": 4,
+          "nom_niveau": "Critique",
+          "couleur": "#C0392B",
           "facteurs": {
             "fai_zone_2": {
               "valeur": null,
@@ -4467,7 +4467,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 100.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4486,7 +4486,7 @@
         {
           "horizon": "J+6",
           "date": "2027-01-04",
-          "score": 72.2,
+          "score": 65.8,
           "niveau": 3,
           "nom_niveau": "Alerte",
           "couleur": "#E67E22",
@@ -4497,7 +4497,7 @@
               "disponible": false
             },
             "vent": {
-              "valeur": 58.0,
+              "valeur": 47.0,
               "poids_applique": 0.583,
               "disponible": true
             },
@@ -4559,45 +4559,45 @@
         "previsions": [
           {
             "date": "2026-12-29",
-            "vent_moyen_kmh": 22.0,
-            "vent_max_kmh": 28.0,
-            "direction_dominante_deg": 250.0
+            "vent_moyen_kmh": 21.9,
+            "vent_max_kmh": 28.8,
+            "direction_dominante_deg": 244.0
           },
           {
             "date": "2026-12-30",
-            "vent_moyen_kmh": 26.0,
-            "vent_max_kmh": 34.4,
-            "direction_dominante_deg": 242.0
+            "vent_moyen_kmh": 28.0,
+            "vent_max_kmh": 39.8,
+            "direction_dominante_deg": 244.0
           },
           {
             "date": "2026-12-31",
-            "vent_moyen_kmh": 26.2,
-            "vent_max_kmh": 35.8,
-            "direction_dominante_deg": 276.0
+            "vent_moyen_kmh": 37.2,
+            "vent_max_kmh": 62.4,
+            "direction_dominante_deg": 285.0
           },
           {
             "date": "2027-01-01",
-            "vent_moyen_kmh": 42.2,
-            "vent_max_kmh": 58.1,
-            "direction_dominante_deg": 265.0
+            "vent_moyen_kmh": 37.3,
+            "vent_max_kmh": 59.1,
+            "direction_dominante_deg": 266.0
           },
           {
             "date": "2027-01-02",
-            "vent_moyen_kmh": 12.9,
-            "vent_max_kmh": 21.0,
-            "direction_dominante_deg": 309.0
+            "vent_moyen_kmh": 16.0,
+            "vent_max_kmh": 23.7,
+            "direction_dominante_deg": 289.0
           },
           {
             "date": "2027-01-03",
-            "vent_moyen_kmh": 10.8,
-            "vent_max_kmh": 17.7,
-            "direction_dominante_deg": 252.0
+            "vent_moyen_kmh": 14.7,
+            "vent_max_kmh": 21.0,
+            "direction_dominante_deg": 304.0
           },
           {
             "date": "2027-01-04",
-            "vent_moyen_kmh": 22.5,
-            "vent_max_kmh": 26.6,
-            "direction_dominante_deg": 203.0
+            "vent_moyen_kmh": 31.9,
+            "vent_max_kmh": 47.6,
+            "direction_dominante_deg": 245.0
           }
         ],
         "avertissement": null
